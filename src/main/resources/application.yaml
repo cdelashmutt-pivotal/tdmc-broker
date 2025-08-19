@@ -8,25 +8,29 @@ spring:
           truststore:
             certificate: |
               -----BEGIN CERTIFICATE-----
-              MIIDRjCCAi6gAwIBAgIIfgPdM5bUq7owDQYJKoZIhvcNAQELBQAwHjEcMBoGA1UE
-              AwwTKi50ZG1jLnRhbnp1LmxhYi1jYTAeFw0yNTAyMDUxNTE0NTZaFw0yNzAyMDUx
-              NTE0NTZaMBsxGTAXBgNVBAMMECoudGRtYy50YW56dS5sYWIwggEiMA0GCSqGSIb3
-              DQEBAQUAA4IBDwAwggEKAoIBAQCeaPY5pIOjOXFCfjfa8LVyINUruoI4fQy8QCQ7
-              iJi4gER8eppDu6GMnZqwrQmtqJpkXSP0pAdm2DkFzQuF8iwCzQPL0GU0TFADr8MH
-              7VhRLdP8UlKXJXpcJblOmTkzuaMYyHze8Nyo8fIfbkKxZDFEgHQNbS9BcZqrWpbU
-              xJwLU7Scq7bnW3xd5zvJzMcMwBsNbcwfa9g4cPfvZP9cjIwFx0645JsDJH0Uxq0I
-              CcTQo/Mk7aa76hfP9qCzrmeR9qwzATGB5ytxwsIiZXwjKVxRs/GnO2gu/+sebe9k
-              9pjNo21HsqXTcPFdWaYECXYHyUnDs8ZB6o/yvo2xYR/fwn6zAgMBAAGjgYowgYcw
+              MIIDRjCCAi6gAwIBAgIICgI7F1AFU4UwDQYJKoZIhvcNAQELBQAwHjEcMBoGA1UE
+              AwwTKi50ZG1jLnRhbnp1LmxhYi1jYTAeFw0yNTA3MDcxODEwNTdaFw0yNzA3MDcx
+              ODEwNTdaMBsxGTAXBgNVBAMMECoudGRtYy50YW56dS5sYWIwggEiMA0GCSqGSIb3
+              DQEBAQUAA4IBDwAwggEKAoIBAQCr3282/X8Z2rtMeC4C6RG5N8JGStLC4Z4+kfou
+              YI3ymCqPbPJD8DneThUFyyoYLEBw9tKH+XPvLPZOxm1pxJgCeUtIhMGZqnU2DaXs
+              vaFFVNYsNHl6V0g30kPBVrZczOmMYDuOM5aZ4Cn9yBUNt0NsLdGc2H4K6fQSwc00
+              G5mUNXz4HkVhd+8pJyEvL7U4+srEMKBJ4+hypNcLP4qUJ0b9I4vjeHokuzod32EU
+              QdRuI2YmY4lywOVIKulyWwU7JowcuFIfWKbHqwh8GJSBzCLxR98A7ri7UxQx4k6J
+              x+K6WeeomuNp819FAXH6bA6DUcnwiGSF8q9KfA9UY/A+XNkrAgMBAAGjgYowgYcw
               DgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQC
-              MAAwHwYDVR0jBBgwFoAUFfhWb2HTf28T+2d3m0Xt06PNmncwMQYDVR0RBCowKIIQ
-              Ki50ZG1jLnRhbnp1LmxhYoIOdGRtYy50YW56dS5sYWKHBAoAPBIwDQYJKoZIhvcN
-              AQELBQADggEBAMdKZizMyEYCSQIK3PIYT6Il5AvxWJG2ULOpXBYTBsYOTjmrsZ4r
-              Sf3qMszjnH5udwR3AzsIRiRzA35iPOHXFtnHfNltqOuiSsRpTN7EAxQsUZQ+j3ft
-              3TYjHC5EcDn9f5vXz7/JY5RvkYU4IZlZ14eA9jsC6jDuiZIIQCWkMyDc1j1aKmcm
-              CvzLKzuBW6evjPjBS4mOGySTpTg7jAdhmU03qIOi9TC5c2Coi7xFOphZsJMmmY29
-              8nYwpMwUCYcaYBfxhZbmrCt1jaBI8Nl3XCtFDDNP+6n15jMquqDC+J+jB3ZQ9xub
-              pB+kbWO5kMh5TsfCv+iYHB9ouR5csn1yysM=
+              MAAwHwYDVR0jBBgwFoAUT3a/IFqg7yPQhfiyyF3yWCQ9GRwwMQYDVR0RBCowKIIQ
+              Ki50ZG1jLnRhbnp1LmxhYoIOdGRtYy50YW56dS5sYWKHBMCoFhQwDQYJKoZIhvcN
+              AQELBQADggEBADgF7R43fytWLfEAH8ju7NLfgCBLnsInk3jaDTmO2FbL84go6K4K
+              wdFPhrWI/20R856QJYL1KaIQuV/HrNnhRKfB09ioxTeWrnEqPOuLQcSKYohGX01g
+              g32I09kIZ/aPSz0aGqNJ8o2h1VpYpqt4E/YyCMNDMn9g7clgkJGBIS/2DTphr2Kw
+              6++rPdn3qbDUnh0iU9zJviOE8lreUY7LweLPBDQFOvbiJAngBZhbT1GsFkrPDXUF
+              LAcFjsmDragPshQlkVX4G93kJTO5nPLOdBB8GmNSmmmNXqfy7VbNdPwUSWeQp2jn
+              uTUkvmwGI8AvOkNj8YHBxvjwcwWHqie0aKU=
               -----END CERTIFICATE-----
 tdmc:
   api:
-    base: https://tdmc-cp-lab-01.tdmc.tanzu.lab/api
+    base: ${TDMC_API_BASE:https://tdmc-cp-lab-01.tdmc.tanzu.lab/api}
+  auth:
+    client-id: ${TDMC_AUTH_CLIENT_ID}
+    client-secret: ${TDMC_AUTH_CLIENT_SECRET}
+    org-id: ${TDMC_AUTH_ORG_ID}

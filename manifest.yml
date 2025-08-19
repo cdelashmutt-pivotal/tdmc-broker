@@ -1,0 +1,14 @@
+---
+applications:
+- name: tdmc-broker
+  path: target/tdmc-broker-0.0.1-SNAPSHOT.jar
+  buildpacks:
+    - java_buildpack_offline
+  memory: 1G
+  disk_quota: 1G
+  env:
+    JBP_CONFIG_OPEN_JDK_JRE: '{ jre: { version: 21.+ } }'
+    # TDMC_AUTH_CLIENT_ID: "your-client-id-here"
+    # TDMC_AUTH_CLIENT_SECRET: "your-client-secret-here"
+    # TDMC_AUTH_ORG_ID: "your-org-id-here"
+    # TDMC_API_BASE: "https://tdmc-cp-lab-01.tdmc.tanzu.lab/api"

@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: TDMC Broker
+  ssl:
+    bundle:
+      pem:
+        tdmc:
+          truststore:
+            certificate: |
+              -----BEGIN CERTIFICATE-----
+              MIIDRjCCAi6gAwIBAgIIfgPdM5bUq7owDQYJKoZIhvcNAQELBQAwHjEcMBoGA1UE
+              AwwTKi50ZG1jLnRhbnp1LmxhYi1jYTAeFw0yNTAyMDUxNTE0NTZaFw0yNzAyMDUx
+              NTE0NTZaMBsxGTAXBgNVBAMMECoudGRtYy50YW56dS5sYWIwggEiMA0GCSqGSIb3
+              DQEBAQUAA4IBDwAwggEKAoIBAQCeaPY5pIOjOXFCfjfa8LVyINUruoI4fQy8QCQ7
+              iJi4gER8eppDu6GMnZqwrQmtqJpkXSP0pAdm2DkFzQuF8iwCzQPL0GU0TFADr8MH
+              7VhRLdP8UlKXJXpcJblOmTkzuaMYyHze8Nyo8fIfbkKxZDFEgHQNbS9BcZqrWpbU
+              xJwLU7Scq7bnW3xd5zvJzMcMwBsNbcwfa9g4cPfvZP9cjIwFx0645JsDJH0Uxq0I
+              CcTQo/Mk7aa76hfP9qCzrmeR9qwzATGB5ytxwsIiZXwjKVxRs/GnO2gu/+sebe9k
+              9pjNo21HsqXTcPFdWaYECXYHyUnDs8ZB6o/yvo2xYR/fwn6zAgMBAAGjgYowgYcw
+              DgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQC
+              MAAwHwYDVR0jBBgwFoAUFfhWb2HTf28T+2d3m0Xt06PNmncwMQYDVR0RBCowKIIQ
+              Ki50ZG1jLnRhbnp1LmxhYoIOdGRtYy50YW56dS5sYWKHBAoAPBIwDQYJKoZIhvcN
+              AQELBQADggEBAMdKZizMyEYCSQIK3PIYT6Il5AvxWJG2ULOpXBYTBsYOTjmrsZ4r
+              Sf3qMszjnH5udwR3AzsIRiRzA35iPOHXFtnHfNltqOuiSsRpTN7EAxQsUZQ+j3ft
+              3TYjHC5EcDn9f5vXz7/JY5RvkYU4IZlZ14eA9jsC6jDuiZIIQCWkMyDc1j1aKmcm
+              CvzLKzuBW6evjPjBS4mOGySTpTg7jAdhmU03qIOi9TC5c2Coi7xFOphZsJMmmY29
+              8nYwpMwUCYcaYBfxhZbmrCt1jaBI8Nl3XCtFDDNP+6n15jMquqDC+J+jB3ZQ9xub
+              pB+kbWO5kMh5TsfCv+iYHB9ouR5csn1yysM=
+              -----END CERTIFICATE-----
+tdmc:
+  api:
+    base: https://tdmc-cp-lab-01.tdmc.tanzu.lab/api
